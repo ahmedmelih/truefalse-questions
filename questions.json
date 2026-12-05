@@ -1,0 +1,482 @@
+[
+  {
+    "id": "lightning-same-place",
+    "statement": "Lightning never strikes the same place twice.",
+    "answer": false,
+    "explanation": "Lightning tends to hit tall, pointed, isolated things, and it hits them again and again. The Empire State Building is struck about 23 times a year.",
+    "sourceName": "weather.gov",
+    "sourceURL": "https://www.weather.gov/safety/lightning-myths"
+  },
+  {
+    "id": "sound-water",
+    "statement": "Sound travels faster in water than in air.",
+    "answer": true,
+    "explanation": "Sound moves about five times faster through water than through air, which is why whales can hear each other across huge distances.",
+    "sourceName": "NOAA",
+    "sourceURL": "https://oceanservice.noaa.gov/facts/sound.html"
+  },
+  {
+    "id": "rubber-tires-lightning",
+    "statement": "A car's rubber tires are what protect you from lightning.",
+    "answer": false,
+    "explanation": "Rubber tires give no protection. A hard-topped car is fairly safe because its metal frame carries the strike around you and into the ground.",
+    "sourceName": "NOAA",
+    "sourceURL": "https://www.noaa.gov/jetstream/lightning-safety"
+  },
+  {
+    "id": "knuckle-cracking",
+    "statement": "Cracking your knuckles causes arthritis.",
+    "answer": false,
+    "explanation": "Studies comparing habitual knuckle-crackers with people who don't crack found no difference in rates of hand arthritis.",
+    "sourceName": "Harvard Health",
+    "sourceURL": "https://www.health.harvard.edu/pain/does-knuckle-cracking-cause-arthritis"
+  },
+  {
+    "id": "lightning-hotter-sun",
+    "statement": "A lightning bolt is hotter than the surface of the Sun.",
+    "answer": true,
+    "explanation": "Lightning can heat the air around it to about 50,000°F, roughly five times hotter than the Sun's surface.",
+    "sourceName": "weather.gov",
+    "sourceURL": "https://www.weather.gov/safety/lightning-temperature"
+  },
+  {
+    "id": "seasons-distance",
+    "statement": "Summer happens because Earth is closer to the Sun.",
+    "answer": false,
+    "explanation": "Seasons come from the tilt of Earth's axis. Earth is actually closest to the Sun in early January, during the Northern Hemisphere's winter.",
+    "sourceName": "NASA",
+    "sourceURL": "https://spaceplace.nasa.gov/seasons/en/"
+  },
+  {
+    "id": "babies-more-bones",
+    "statement": "Babies have more bones than adults.",
+    "answer": true,
+    "explanation": "Newborns have about 275 to 300 bones. Many fuse together as children grow, leaving most adults with 206.",
+    "sourceName": "Cleveland Clinic",
+    "sourceURL": "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have"
+  },
+  {
+    "id": "shaving-thicker",
+    "statement": "Shaving makes hair grow back thicker.",
+    "answer": false,
+    "explanation": "Shaving doesn't change hair's thickness, color or growth rate. Regrowth just feels coarse because the razor leaves each hair with a blunt tip.",
+    "sourceName": "Mayo Clinic",
+    "sourceURL": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/hair-removal/faq-20058427"
+  },
+  {
+    "id": "spiders-insects",
+    "statement": "Spiders are insects.",
+    "answer": false,
+    "explanation": "Spiders are arachnids, like scorpions and ticks. Arachnids have eight legs, while insects have six.",
+    "sourceName": "Smithsonian",
+    "sourceURL": "https://smithsonianeducation.org/educators/lesson_plans/under_spell_spiders/introduction.html"
+  },
+  {
+    "id": "peanuts-legumes",
+    "statement": "Peanuts are not true nuts.",
+    "answer": true,
+    "explanation": "Peanuts grow underground and are legumes, related to peas and beans, not nuts that grow on trees.",
+    "sourceName": "National Peanut Board",
+    "sourceURL": "https://nationalpeanutboard.org/allergies/myth-and-facts/"
+  },
+  {
+    "id": "earth-71-water",
+    "statement": "About 71 percent of Earth's surface is covered by water.",
+    "answer": true,
+    "explanation": "Water covers about 71 percent of the surface, and the oceans hold about 96.5 percent of all Earth's water.",
+    "sourceName": "USGS",
+    "sourceURL": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
+  },
+  {
+    "id": "napoleon-short",
+    "statement": "Napoleon was unusually short.",
+    "answer": false,
+    "explanation": "He was about 5 feet 7 inches, slightly above average for a Frenchman of his time. British cartoons helped spread the short-man myth.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://www.britannica.com/question/Was-Napoleon-short"
+  },
+  {
+    "id": "koala-bear",
+    "statement": "Koalas are a type of bear.",
+    "answer": false,
+    "explanation": "Koalas are marsupials, like kangaroos. Mothers carry their young, called joeys, in a pouch.",
+    "sourceName": "San Diego Zoo",
+    "sourceURL": "https://kids.sandiegozoo.org/animals/koala"
+  },
+  {
+    "id": "cheetah-fastest",
+    "statement": "The cheetah is the fastest land mammal.",
+    "answer": true,
+    "explanation": "Cheetahs can go from 0 to 45 mph in about 2.5 seconds and reach top speeds of 60 to 70 mph.",
+    "sourceName": "Smithsonian's National Zoo",
+    "sourceURL": "https://nationalzoo.si.edu/conservation/cheetah-breeding-program"
+  },
+  {
+    "id": "coffee-beans-seeds",
+    "statement": "Coffee beans are actually seeds.",
+    "answer": true,
+    "explanation": "Coffee beans are the roasted seeds of a red fruit called the coffee cherry.",
+    "sourceName": "National Coffee Association",
+    "sourceURL": "https://www.ncausa.org/About-Coffee/What-is-Coffee"
+  },
+  {
+    "id": "earthquake-prediction",
+    "statement": "Scientists can predict exactly when a major earthquake will hit.",
+    "answer": false,
+    "explanation": "No one has ever predicted a major earthquake. Scientists can only estimate the chance of one happening in an area over a span of years.",
+    "sourceName": "USGS",
+    "sourceURL": "https://www.usgs.gov/faqs/can-you-predict-earthquakes"
+  },
+  {
+    "id": "swallow-spiders",
+    "statement": "People swallow about eight spiders a year in their sleep.",
+    "answer": false,
+    "explanation": "There's no evidence for it. Spiders avoid sleeping people, and the \"eight spiders\" claim seems to have been made up in the 1990s.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://www.britannica.com/story/do-we-really-swallow-spiders-in-our-sleep"
+  },
+  {
+    "id": "great-wall-space",
+    "statement": "The Great Wall of China can be seen from space with the naked eye.",
+    "answer": false,
+    "explanation": "The wall is long but narrow and blends into the land around it, so astronauts have reported they can't make it out with the naked eye.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://www.britannica.com/question/Can-you-see-the-Great-Wall-of-China-from-space"
+  },
+  {
+    "id": "polar-bear-skin",
+    "statement": "Polar bears have black skin.",
+    "answer": true,
+    "explanation": "Under their thick fur, polar bears' skin is black. Cubs are born with pink skin that darkens within a few months.",
+    "sourceName": "Polar Bears International",
+    "sourceURL": "https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin"
+  },
+  {
+    "id": "pure-water-conduct",
+    "statement": "Pure water is a poor conductor of electricity.",
+    "answer": true,
+    "explanation": "It's the dissolved salts and minerals in everyday water that carry electricity. Tap and natural water still conduct, so never mix water and electricity.",
+    "sourceName": "USGS",
+    "sourceURL": "https://www.usgs.gov/water-science-school/science/conductivity-electrical-conductance-and-water"
+  },
+  {
+    "id": "hurricane-typhoon",
+    "statement": "A hurricane and a typhoon are the same kind of storm.",
+    "answer": true,
+    "explanation": "Both are tropical cyclones. The only difference is where in the world the storm forms.",
+    "sourceName": "NOAA",
+    "sourceURL": "https://oceanservice.noaa.gov/facts/cyclone.html"
+  },
+  {
+    "id": "baby-bird-touch",
+    "statement": "If you touch a baby bird, its parents will abandon it.",
+    "answer": false,
+    "explanation": "Parent birds still accept a chick that a human has touched. Most birds have a poor sense of smell anyway.",
+    "sourceName": "Cornell Lab of Ornithology",
+    "sourceURL": "https://www.allaboutbirds.org/news/if-i-handle-a-baby-bird-will-the-parents-abandon-it/"
+  },
+  {
+    "id": "vikings-horned-helmets",
+    "statement": "Vikings wore horned helmets in battle.",
+    "answer": false,
+    "explanation": "There's no evidence of it. Horned headgear had gone out of fashion long before the Viking Age, and the popular image comes largely from 19th-century opera costumes.",
+    "sourceName": "National Geographic",
+    "sourceURL": "https://www.nationalgeographic.com/history/article/norse-mythology"
+  },
+  {
+    "id": "ocean-oxygen",
+    "statement": "About half of Earth's oxygen is produced in the ocean.",
+    "answer": true,
+    "explanation": "Tiny ocean plants called phytoplankton make at least half of Earth's oxygen, more than all the tropical rainforests combined.",
+    "sourceName": "NOAA",
+    "sourceURL": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+  },
+  {
+    "id": "penguins-north-pole",
+    "statement": "Penguins live at the North Pole.",
+    "answer": false,
+    "explanation": "All penguins live in the Southern Hemisphere. You won't find any in the Arctic.",
+    "sourceName": "NOAA",
+    "sourceURL": "https://oceanservice.noaa.gov/facts/penguinsfly.html"
+  },
+  {
+    "id": "hummingbirds-backward",
+    "statement": "Hummingbirds can fly backward.",
+    "answer": true,
+    "explanation": "Hummingbirds can hover and fly forward, sideways, backward and straight up.",
+    "sourceName": "Smithsonian",
+    "sourceURL": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2022/09/02/four-reasons-why-there-is-more-to-hummingbirds-than-meets-the-eye/"
+  },
+  {
+    "id": "blue-whale-largest",
+    "statement": "The blue whale is the largest animal known to have ever lived.",
+    "answer": true,
+    "explanation": "Blue whales are bigger than any dinosaur discovered so far, and they survive almost entirely on tiny krill.",
+    "sourceName": "NOAA Fisheries",
+    "sourceURL": "https://www.fisheries.noaa.gov/species/blue-whale"
+  },
+  {
+    "id": "camel-humps-water",
+    "statement": "Camels store water in their humps.",
+    "answer": false,
+    "explanation": "Camel humps store fat, which camels use for energy when food is scarce.",
+    "sourceName": "Library of Congress",
+    "sourceURL": "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/"
+  },
+  {
+    "id": "everest-base-to-peak",
+    "statement": "Mount Everest is the tallest mountain on Earth measured from base to peak.",
+    "answer": false,
+    "explanation": "Everest has the highest summit above sea level, but Mauna Kea in Hawaii rises more than 33,500 feet from its base on the ocean floor.",
+    "sourceName": "NOAA",
+    "sourceURL": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+  },
+  {
+    "id": "kilimanjaro-volcano",
+    "statement": "Mount Kilimanjaro is a volcano.",
+    "answer": true,
+    "explanation": "Kilimanjaro, Africa's highest mountain, is a dormant volcano made of three volcanic cones.",
+    "sourceName": "Smithsonian Global Volcanism Program",
+    "sourceURL": "https://volcano.si.edu/volcano.cfm?vn=222150"
+  },
+  {
+    "id": "sharks-bones",
+    "statement": "Sharks have bones.",
+    "answer": false,
+    "explanation": "A shark's skeleton is made of cartilage, the same flexible material in your nose and ears.",
+    "sourceName": "NOAA Fisheries",
+    "sourceURL": "https://www.fisheries.noaa.gov/feature-story/12-shark-facts-may-surprise-you"
+  },
+  {
+    "id": "seahorse-dads",
+    "statement": "Male seahorses give birth.",
+    "answer": true,
+    "explanation": "The female puts her eggs in the male's pouch, and he carries them until they hatch and then gives birth to the young.",
+    "sourceName": "National Geographic",
+    "sourceURL": "https://www.nationalgeographic.com/pages/article/seahorse-fathers-take-reins-in-childbirth"
+  },
+  {
+    "id": "titanic-maiden-voyage",
+    "statement": "The Titanic sank on its very first voyage.",
+    "answer": true,
+    "explanation": "The Titanic hit an iceberg in April 1912, just days into its maiden voyage from Southampton to New York.",
+    "sourceName": "Royal Museums Greenwich",
+    "sourceURL": "https://www.rmg.co.uk/discover/explore/rms-titanic-fact-sheet"
+  },
+  {
+    "id": "pluto-planet",
+    "statement": "Pluto is officially classified as a planet.",
+    "answer": false,
+    "explanation": "Pluto was reclassified as a dwarf planet in 2006 by the International Astronomical Union.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://www.britannica.com/summary/Pluto-dwarf-planet"
+  },
+  {
+    "id": "banana-berry",
+    "statement": "Botanically speaking, a banana is a berry.",
+    "answer": true,
+    "explanation": "A berry grows from a single flower's ovary and has seeds inside its flesh. Bananas qualify. Strawberries, oddly, do not.",
+    "sourceName": "Live Science",
+    "sourceURL": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html"
+  },
+  {
+    "id": "fortune-cookies-china",
+    "statement": "Fortune cookies were invented in China.",
+    "answer": false,
+    "explanation": "Fortune cookies most likely come from Japan and became popular through Chinese restaurants in the United States.",
+    "sourceName": "Smithsonian",
+    "sourceURL": "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/"
+  },
+  {
+    "id": "dc-first-capital",
+    "statement": "Washington, D.C. was the first capital of the United States under the Constitution.",
+    "answer": false,
+    "explanation": "New York City was. George Washington took his oath of office at Federal Hall in New York in 1789.",
+    "sourceName": "National Park Service",
+    "sourceURL": "https://www.nps.gov/feha/learn/hc.htm"
+  },
+  {
+    "id": "boiling-altitude",
+    "statement": "Water boils at a lower temperature high in the mountains.",
+    "answer": true,
+    "explanation": "There's less air pressure at high elevation, so water boils sooner. In Yellowstone, about 7,300 feet up, it boils at around 93°C (200°F) instead of 100°C.",
+    "sourceName": "USGS",
+    "sourceURL": "https://www.usgs.gov/observatories/yvo/news/how-hot-are-yellowstones-boiling-waters-some-are-hotter-others"
+  },
+  {
+    "id": "tomato-fruit",
+    "statement": "Botanically, a tomato is a fruit.",
+    "answer": true,
+    "explanation": "It grows from the plant's flower and holds seeds, so botanists call it a fruit, even though cooks treat it as a vegetable.",
+    "sourceName": "Iowa State University Extension",
+    "sourceURL": "https://yardandgarden.extension.iastate.edu/faq/tomato-fruit-or-vegetable"
+  },
+  {
+    "id": "dogs-black-white",
+    "statement": "Dogs see the world only in black and white.",
+    "answer": false,
+    "explanation": "Dogs see some colors, mainly blues and yellows. Their color vision is similar to a person with red-green color blindness.",
+    "sourceName": "American Kennel Club",
+    "sourceURL": "https://www.akc.org/expert-advice/lifestyle/are-dogs-color-blind/"
+  },
+  {
+    "id": "octopus-three-hearts",
+    "statement": "Octopuses have three hearts.",
+    "answer": true,
+    "explanation": "Two hearts pump blood through the gills and a third pumps it around the rest of the body. Their blood is blue, too, because it uses copper instead of iron.",
+    "sourceName": "Smithsonian",
+    "sourceURL": "https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/"
+  },
+  {
+    "id": "tongue-map",
+    "statement": "Different parts of your tongue taste different flavors.",
+    "answer": false,
+    "explanation": "The famous tongue map is wrong. Receptors for sweet, salty, sour and bitter are found all over the tongue.",
+    "sourceName": "Smithsonian",
+    "sourceURL": "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/"
+  },
+  {
+    "id": "antarctica-desert",
+    "statement": "Antarctica is the largest desert in the world.",
+    "answer": true,
+    "explanation": "Deserts are defined by how little precipitation they get, not by heat. By that measure, Antarctica's ice sheet is the biggest desert on Earth.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://www.britannica.com/topic/worlds-largest-deserts-2225895"
+  },
+  {
+    "id": "saturn-only-rings",
+    "statement": "Saturn is the only planet with rings.",
+    "answer": false,
+    "explanation": "Jupiter, Uranus and Neptune have rings too. Saturn's are just the biggest and brightest.",
+    "sourceName": "NASA",
+    "sourceURL": "https://spaceplace.nasa.gov/all-about-saturn"
+  },
+  {
+    "id": "venus-day-year",
+    "statement": "A day on Venus is longer than a year on Venus.",
+    "answer": true,
+    "explanation": "Venus spins very slowly: one turn takes about 243 Earth days, while one trip around the Sun takes about 225.",
+    "sourceName": "NASA",
+    "sourceURL": "https://spaceplace.nasa.gov/all-about-venus/en/"
+  },
+  {
+    "id": "statue-liberty-color",
+    "statement": "The Statue of Liberty was not green when it was first unveiled.",
+    "answer": true,
+    "explanation": "It was the reddish-brown color of new copper in 1886. Weather slowly turned the copper into the green layer, called a patina, that we see today.",
+    "sourceName": "American Chemical Society",
+    "sourceURL": "https://www.acs.org/pressroom/reactions/library/the-statue-of-libertys-true-colors.html"
+  },
+  {
+    "id": "mars-two-moons",
+    "statement": "Mars has two moons.",
+    "answer": true,
+    "explanation": "Mars has two small moons, Phobos and Deimos. Both may be captured asteroids.",
+    "sourceName": "NASA",
+    "sourceURL": "https://science.nasa.gov/mars/moons"
+  },
+  {
+    "id": "owls-360",
+    "statement": "Owls can turn their heads all the way around, 360 degrees.",
+    "answer": false,
+    "explanation": "Owls can turn their heads up to about 270 degrees, which is impressive but not a full circle.",
+    "sourceName": "National Geographic",
+    "sourceURL": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees"
+  },
+  {
+    "id": "eiffel-temporary",
+    "statement": "The Eiffel Tower was only meant to stand for 20 years.",
+    "answer": true,
+    "explanation": "Built for the 1889 World's Fair, it was supposed to come down after 20 years. Its use for radio helped save it.",
+    "sourceName": "Eiffel Tower (official site)",
+    "sourceURL": "https://www.toureiffel.paris/en/news/history-and-culture/when-eiffel-tower-was-subject-controversy"
+  },
+  {
+    "id": "venus-hottest",
+    "statement": "Venus is the hottest planet in our solar system.",
+    "answer": true,
+    "explanation": "Mercury is closer to the Sun, but Venus's thick atmosphere traps heat in a runaway greenhouse effect. Its surface is hot enough to melt lead.",
+    "sourceName": "NASA",
+    "sourceURL": "https://science.nasa.gov/venus/facts"
+  },
+  {
+    "id": "russia-time-zones",
+    "statement": "Russia spans 11 time zones.",
+    "answer": true,
+    "explanation": "Russia stretches across 11 time zones, from Kaliningrad in the west to Kamchatka in the east.",
+    "sourceName": "timeanddate.com",
+    "sourceURL": "https://www.timeanddate.com/time/zone/russia"
+  },
+  {
+    "id": "blood-blue",
+    "statement": "Blood is blue inside your body until it touches air.",
+    "answer": false,
+    "explanation": "Human blood is always red. It's bright red when full of oxygen and a darker red when low on it. Veins only look blue through your skin.",
+    "sourceName": "Cleveland Clinic",
+    "sourceURL": "https://health.clevelandclinic.org/what-color-is-blood"
+  },
+  {
+    "id": "amazon-largest-rainforest",
+    "statement": "The Amazon is the largest tropical rainforest in the world.",
+    "answer": true,
+    "explanation": "The Amazon covers about 1.4 billion acres and holds half of the planet's remaining tropical forests.",
+    "sourceName": "WWF",
+    "sourceURL": "https://www.worldwildlife.org/resources/facts/what-animals-live-in-the-amazon-and-8-other-amazon-facts/"
+  },
+  {
+    "id": "heat-lightning",
+    "statement": "Heat lightning is a special kind of lightning caused by hot weather.",
+    "answer": false,
+    "explanation": "\"Heat lightning\" is ordinary lightning from a storm too far away for you to hear the thunder, and that storm may be heading your way.",
+    "sourceName": "weather.gov",
+    "sourceURL": "https://www.weather.gov/fwd/ltgmythvfact"
+  },
+  {
+    "id": "sunlight-8-minutes",
+    "statement": "Sunlight takes about 8 minutes to reach Earth.",
+    "answer": true,
+    "explanation": "The Sun is about 93 million miles away, so its light needs roughly 8 minutes and 20 seconds to get here. You always see the Sun as it was a few minutes ago.",
+    "sourceName": "Smithsonian",
+    "sourceURL": "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth"
+  },
+  {
+    "id": "declaration-july-4",
+    "statement": "Most signers of the Declaration of Independence signed it on July 4, 1776.",
+    "answer": false,
+    "explanation": "Congress adopted the Declaration on July 4, but the signing of the official parchment copy began on August 2, 1776.",
+    "sourceName": "National Archives",
+    "sourceURL": "https://www.archives.gov/historical-docs/declaration"
+  },
+  {
+    "id": "alaska-russia",
+    "statement": "The United States bought Alaska from Russia.",
+    "answer": true,
+    "explanation": "In 1867 the United States agreed to pay Russia $7.2 million for Alaska.",
+    "sourceName": "National Archives",
+    "sourceURL": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska"
+  },
+  {
+    "id": "ostrich-head-sand",
+    "statement": "Ostriches bury their heads in the sand when scared.",
+    "answer": false,
+    "explanation": "They'd suffocate. Ostriches dig shallow nests and turn their eggs with their beaks, which from a distance looks like a buried head.",
+    "sourceName": "National Geographic Kids",
+    "sourceURL": "https://kids.nationalgeographic.com/nature/article/animal-myths-busted"
+  },
+  {
+    "id": "bulls-red",
+    "statement": "Bulls charge because they're angered by the color red.",
+    "answer": false,
+    "explanation": "Cattle can't really see red. It's the movement of the matador's cape that provokes the bull, not its color.",
+    "sourceName": "Live Science",
+    "sourceURL": "https://www.livescience.com/33700-bulls-charge-red.html"
+  },
+  {
+    "id": "bats-blind",
+    "statement": "Bats are blind.",
+    "answer": false,
+    "explanation": "Bats can see. They have small but sensitive eyes that work well in very low light, and many also use echolocation.",
+    "sourceName": "USGS",
+    "sourceURL": "https://www.usgs.gov/faqs/are-bats-blind"
+  }
+]
