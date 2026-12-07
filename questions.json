@@ -478,5 +478,61 @@
     "explanation": "Bats can see. They have small but sensitive eyes that work well in very low light, and many also use echolocation.",
     "sourceName": "USGS",
     "sourceURL": "https://www.usgs.gov/faqs/are-bats-blind"
+  },
+  {
+    "id": "neptune-year",
+    "statement": "One year on Neptune lasts about 165 Earth years.",
+    "answer": true,
+    "explanation": "Neptune is so far from the Sun that one full orbit takes about 165 Earth years, or roughly 60,190 Earth days.",
+    "sourceName": "NASA",
+    "sourceURL": "https://science.nasa.gov/neptune/facts"
+  },
+  {
+    "id": "carrots-night-vision",
+    "statement": "Eating lots of carrots gives you night vision.",
+    "answer": false,
+    "explanation": "Carrots' vitamin A helps only if you lack it. The myth was spread by WWII British propaganda to hide the RAF's use of radar.",
+    "sourceName": "Smithsonian Magazine",
+    "sourceURL": "https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484/"
+  },
+  {
+    "id": "female-mosquitoes-bite",
+    "statement": "Only female mosquitoes bite people.",
+    "answer": true,
+    "explanation": "Females need a blood meal to make eggs. Males can't pierce skin and feed only on nectar and fruit juices.",
+    "sourceName": "CDC",
+    "sourceURL": "https://www.cdc.gov/mosquitoes/about/what-is-a-mosquito.html"
+  },
+  {
+    "id": "sydney-capital",
+    "statement": "Sydney is the capital of Australia.",
+    "answer": false,
+    "explanation": "Australia's capital is Canberra, a city chosen as the site for the new federal capital in 1909.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://www.britannica.com/place/Canberra"
+  },
+  {
+    "id": "skin-largest-organ",
+    "statement": "Your skin is the largest organ of your body.",
+    "answer": true,
+    "explanation": "Skin counts as an organ, and it's the body's biggest, protecting you from germs, injury and water loss.",
+    "sourceName": "Cleveland Clinic",
+    "sourceURL": "https://my.clevelandclinic.org/health/body/10978-skin"
+  },
+  {
+    "id": "hundred-years-war",
+    "statement": "The Hundred Years' War lasted exactly 100 years.",
+    "answer": false,
+    "explanation": "It ran on and off from 1337 to 1453, about 116 years of intermittent fighting between England and France.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://kids.britannica.com/students/article/Hundred-Years-War/274989"
+  },
+  {
+    "id": "diamond-carbon",
+    "statement": "Diamonds are made of pure carbon, like the graphite in pencils.",
+    "answer": true,
+    "explanation": "Diamond and graphite are both pure carbon. In diamond the atoms are locked in a rigid crystal, making it far harder.",
+    "sourceName": "Britannica",
+    "sourceURL": "https://www.britannica.com/topic/diamond-gemstone"
   }
 ]
