@@ -534,5 +534,61 @@
     "explanation": "Diamond and graphite are both pure carbon. In diamond the atoms are locked in a rigid crystal, making it far harder.",
     "sourceName": "Britannica",
     "sourceURL": "https://www.britannica.com/topic/diamond-gemstone"
+  },
+  {
+    "id": "moon-far-side-dark",
+    "statement": "The far side of the Moon is always dark.",
+    "answer": false,
+    "explanation": "The far side just faces away from Earth. It gets as much sunlight as the near side; only the half facing away from the Sun is dark at any moment.",
+    "sourceName": "NASA",
+    "sourceURL": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html"
+  },
+  {
+    "id": "flamingos-pink-diet",
+    "statement": "Flamingos get their pink color from the food they eat.",
+    "answer": true,
+    "explanation": "Pigments called carotenoids in the algae and brine shrimp they eat turn their feathers pink. Chicks hatch gray-white.",
+    "sourceName": "Smithsonian's National Zoo",
+    "sourceURL": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+  },
+  {
+    "id": "humans-dinosaurs",
+    "statement": "Early humans lived alongside the dinosaurs.",
+    "answer": false,
+    "explanation": "The dinosaurs died out roughly 65 million years before the first people appeared on Earth.",
+    "sourceName": "USGS",
+    "sourceURL": "https://www.usgs.gov/faqs/did-people-and-dinosaurs-live-same-time?page=1"
+  },
+  {
+    "id": "curie-two-sciences",
+    "statement": "Marie Curie won Nobel Prizes in two different sciences.",
+    "answer": true,
+    "explanation": "She shared the 1903 Nobel Prize in Physics and won the 1911 Nobel Prize in Chemistry on her own.",
+    "sourceName": "The Nobel Prize",
+    "sourceURL": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/"
+  },
+  {
+    "id": "drain-hemisphere",
+    "statement": "Sinks drain the opposite way in the Southern Hemisphere because of Earth's spin.",
+    "answer": false,
+    "explanation": "The Coriolis effect is far too weak to steer water in a sink or toilet. The basin's shape and leftover motion set the swirl.",
+    "sourceName": "Penn State University",
+    "sourceURL": "https://courses.ems.psu.edu/meteo7/node/1990"
+  },
+  {
+    "id": "vanilla-orchid",
+    "statement": "Natural vanilla comes from the seed pod of an orchid.",
+    "answer": true,
+    "explanation": "Vanilla beans are the pods of a vanilla orchid, harvested months after flowering and then cured to develop their flavor.",
+    "sourceName": "Purdue University",
+    "sourceURL": "https://www.purdue.edu/hla/sites/yardandgarden/the-vanilla-orchid/"
+  },
+  {
+    "id": "brain-ten-percent",
+    "statement": "People use only 10 percent of their brains.",
+    "answer": false,
+    "explanation": "Brain scans show activity throughout the brain every day, and it stays busy even while we sleep.",
+    "sourceName": "MIT McGovern Institute",
+    "sourceURL": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/"
   }
 ]
